@@ -1,0 +1,94 @@
+name: Build and Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: macOS Build & Test
+    runs-on: xcode-27
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Select Xcode 27.2
+        run: |
+          if [[ -d "/Applications/Xcode_27.2.app" ]]; then
+            sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
+          fi
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Resolve version numbers
+        id: version
+        run: |
+          echo "build_number=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+          if [[ "${{ github.ref_type }}" == "tag" && "${{ github.ref_name }}" == v* ]]; then
+            echo "marketing_version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "marketing_version=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run unit tests
+        run: |
+          xcodebuild test \
+            -project Vinyasa.xcodeproj \
+            -scheme Vinyasa \
+            -destination "platform=macOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            VINYASA_GIT_COMMIT="${{ steps.version.outputs.build_number }}"
+
+      - name: Build Release app
+        run: |
+          EXTRA_ARGS=()
+          if [[ -n "${{ steps.version.outputs.marketing_version }}" ]]; then
+            EXTRA_ARGS+=("MARKETING_VERSION=${{ steps.version.outputs.marketing_version }}")
+          fi
+
+          xcodebuild build \
+            -project Vinyasa.xcodeproj \
+            -scheme Vinyasa \
+            -configuration Release \
+            -destination "platform=macOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
+            VINYASA_GIT_COMMIT="${{ steps.version.outputs.build_number }}" \
+            ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"}
+
+      - name: Package Vinyasa.app
+        id: package
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release/Vinyasa.app"
+          APP_VERSION=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_PATH/Contents/Info.plist")
+          ARCHS=$(lipo -archs "$APP_PATH/Contents/MacOS/Vinyasa")
+          if [[ "$ARCHS" == *"arm64"* && "$ARCHS" == *"x86_64"* ]]; then
+            ARCH_LABEL="universal"
+          else
+            ARCH_LABEL="${ARCHS// /-}"
+          fi
+
+          ARTIFACT_NAME="Vinyasa-${APP_VERSION}-${{ steps.version.outputs.build_number }}-${ARCH_LABEL}"
+          mkdir -p build/artifacts
+          ditto -c -k --keepParent "$APP_PATH" "build/artifacts/${ARTIFACT_NAME}.zip"
+
+          echo "artifact_name=${ARTIFACT_NAME}" >> "$GITHUB_OUTPUT"
+          echo "artifact_path=build/artifacts/${ARTIFACT_NAME}.zip" >> "$GITHUB_OUTPUT"
+
+      - name: Upload app artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.package.outputs.artifact_name }}
+          path: ${{ steps.package.outputs.artifact_path }}
+          retention-days: 14

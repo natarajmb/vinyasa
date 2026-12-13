@@ -1,0 +1,2502 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "about.licenseName" : {
+      "comment" : "Linked license name in the About panel credits",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apache License, Version 2.0"
+          }
+        }
+      }
+    },
+    "about.licensePrefix" : {
+      "comment" : "Text before the license link in the About panel credits",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licensed under the "
+          }
+        }
+      }
+    },
+    "about.licenseSuffix" : {
+      "comment" : "Text after the license link in the About panel credits",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "."
+          }
+        }
+      }
+    },
+    "about.sanskritName" : {
+      "comment" : "Sanskrit spelling of the application name shown directly beneath Vinyasa in the About window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "विन्यास"
+          }
+        }
+      }
+    },
+    "about.version" : {
+      "comment" : "Version and build number line shown in the About window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %1$(version)@ (%2$(build)@)"
+          }
+        }
+      }
+    },
+    "alert.cannotAddWhileOrganizing" : {
+      "comment" : "Alert shown when files are dropped while an organize run is active",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cannot add new items while organizing is in progress."
+          }
+        }
+      }
+    },
+    "alert.destinationIsFile" : {
+      "comment" : "Alert shown when a file instead of a folder is dropped onto Organize Into",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%1$(name)@” is a file. “Organize Into” only accepts a folder."
+          }
+        }
+      }
+    },
+    "alert.destinationNotLocalFolder" : {
+      "comment" : "Alert shown when a non-file URL is dropped onto Organize Into",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please drop a local folder for “Organize Into”."
+          }
+        }
+      }
+    },
+    "alert.locationNotFound" : {
+      "comment" : "Alert shown when a recent source or destination is no longer available on disk",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%1$(name)@” could not be found at %2$(path)@. If it is on an external drive or memory card, reconnect it and try again."
+          }
+        }
+      }
+    },
+    "app.name" : {
+      "comment" : "Application display name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vinyasa"
+          }
+        }
+      }
+    },
+    "common.add" : {
+      "comment" : "Generic Add button title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "common.cancel" : {
+      "comment" : "Generic Cancel button title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "common.choose" : {
+      "comment" : "Open panel confirmation button for choosing a folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose"
+          }
+        }
+      }
+    },
+    "common.clear" : {
+      "comment" : "Generic Clear button title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
+          }
+        }
+      }
+    },
+    "common.copyFrom" : {
+      "comment" : "Label for the source items pane",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy From"
+          }
+        }
+      }
+    },
+    "common.dateFolderLabel" : {
+      "comment" : "Label for the date folder format display or picker",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date Folder:"
+          }
+        }
+      }
+    },
+    "common.ifFileExistsLabel" : {
+      "comment" : "Picker label for file collision policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If File Exists:"
+          }
+        }
+      }
+    },
+    "common.ok" : {
+      "comment" : "Generic OK confirmation button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "common.organizeInto" : {
+      "comment" : "Label for the destination folder pane",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organize Into"
+          }
+        }
+      }
+    },
+    "common.remove" : {
+      "comment" : "Generic Remove button title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove"
+          }
+        }
+      }
+    },
+    "common.revealInFinder" : {
+      "comment" : "Button or menu item to reveal a file or folder in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal in Finder"
+          }
+        }
+      }
+    },
+    "common.select" : {
+      "comment" : "Open panel confirmation button for selecting items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select"
+          }
+        }
+      }
+    },
+    "common.selectEllipsis" : {
+      "comment" : "Button title that opens a file or folder picker",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select…"
+          }
+        }
+      }
+    },
+    "conflict.overwrite.description" : {
+      "comment" : "Description for overwrite conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replaces existing destination files with the new copies."
+          }
+        }
+      }
+    },
+    "conflict.overwrite.title" : {
+      "comment" : "Title for overwrite conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overwrite Existing"
+          }
+        }
+      }
+    },
+    "conflict.renameWithSuffix.description" : {
+      "comment" : "Description for rename-with-suffix conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keeps both files by appending (1), (2), etc."
+          }
+        }
+      }
+    },
+    "conflict.renameWithSuffix.title" : {
+      "comment" : "Title for rename-with-suffix conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rename with Suffix"
+          }
+        }
+      }
+    },
+    "conflict.reportError.description" : {
+      "comment" : "Description for report-error conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Never overwrites; reports collisions in the Errors tab."
+          }
+        }
+      }
+    },
+    "conflict.reportError.title" : {
+      "comment" : "Title for report-error conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report Error (Default)"
+          }
+        }
+      }
+    },
+    "conflict.skip.description" : {
+      "comment" : "Description for skip-existing conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leaves existing files untouched and logs collisions as Skipped."
+          }
+        }
+      }
+    },
+    "conflict.skip.title" : {
+      "comment" : "Title for skip-existing conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip Existing"
+          }
+        }
+      }
+    },
+    "conflict.skipIfIdenticalOtherwiseRename.description" : {
+      "comment" : "Description for skip-identical-or-rename conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skips byte-identical duplicates (SHA-256); renames differing files."
+          }
+        }
+      }
+    },
+    "conflict.skipIfIdenticalOtherwiseRename.title" : {
+      "comment" : "Title for skip-identical-or-rename conflict resolution policy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip Identical, Otherwise Rename"
+          }
+        }
+      }
+    },
+    "dateSource.exif" : {
+      "comment" : "Short badge label when date came from image EXIF metadata",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EXIF"
+          }
+        }
+      }
+    },
+    "dateSource.modified" : {
+      "comment" : "Short badge label when date came from file modification timestamp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modified"
+          }
+        }
+      }
+    },
+    "dateSource.video" : {
+      "comment" : "Short badge label when date came from video metadata",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video"
+          }
+        }
+      }
+    },
+    "errorReason.destinationAlreadyExists" : {
+      "comment" : "Error description when a destination file already exists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A file with the same name already exists in the date folder"
+          }
+        }
+      }
+    },
+    "errorReason.invalidPattern" : {
+      "comment" : "Error description for an invalid filter pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid filter pattern: %1$(details)@"
+          }
+        }
+      }
+    },
+    "errorReason.unreadableSource" : {
+      "comment" : "Error description when a source item cannot be read",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not read source item: %1$(details)@"
+          }
+        }
+      }
+    },
+    "filterMode.allFiles.description" : {
+      "comment" : "Description for copy-all-files filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every discovered file is copied regardless of its filename."
+          }
+        }
+      }
+    },
+    "filterMode.allFiles.title" : {
+      "comment" : "Title for copy-all-files filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy all files"
+          }
+        }
+      }
+    },
+    "filterMode.excludeMatching.description" : {
+      "comment" : "Description for exclude-matching filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Files matching any pattern below are skipped."
+          }
+        }
+      }
+    },
+    "filterMode.excludeMatching.title" : {
+      "comment" : "Title for exclude-matching filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy all files except matching"
+          }
+        }
+      }
+    },
+    "filterMode.includeMatching.description" : {
+      "comment" : "Description for include-matching filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only files matching at least one pattern below are copied."
+          }
+        }
+      }
+    },
+    "filterMode.includeMatching.title" : {
+      "comment" : "Title for include-matching filter mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy only matching files"
+          }
+        }
+      }
+    },
+    "filterSummary.excludeFileRules" : {
+      "comment" : "Summary badge segment for active exclude file rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Exclude %1$(count)lld file rule"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Exclude %1$(count)lld file rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "filterSummary.hiddenIncluded" : {
+      "comment" : "Summary badge segment indicating hidden files are included",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden included"
+          }
+        }
+      }
+    },
+    "filterSummary.includeFileRules" : {
+      "comment" : "Summary badge segment for active include file rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Include %1$(count)lld file rule"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Include %1$(count)lld file rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "filterSummary.intactFolderRules" : {
+      "comment" : "Summary badge segment for active intact folder rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$(count)lld intact folder rule"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$(count)lld intact folder rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "help.defaultTopicTitle" : {
+      "comment" : "Fallback title for the first help topic",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overview"
+          }
+        }
+      }
+    },
+    "help.searchPrompt" : {
+      "comment" : "Search field prompt in the Help window sidebar",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search Help"
+          }
+        }
+      }
+    },
+    "help.unavailableMessage" : {
+      "comment" : "Fallback message when the bundled help document cannot be loaded",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The bundled help document (`VinyasaHelp.md`) could not be loaded."
+          }
+        }
+      }
+    },
+    "hierarchy.doubleByDay.subtitle" : {
+      "comment" : "Subtitle for two-level year/day folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Year folders containing one subfolder per day."
+          }
+        }
+      }
+    },
+    "hierarchy.doubleByDay.title" : {
+      "comment" : "Title for two-level year/day folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two Levels (Year / Day)"
+          }
+        }
+      }
+    },
+    "hierarchy.doubleByMonth.subtitle" : {
+      "comment" : "Subtitle for two-level year/month folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Year folders containing one subfolder per month."
+          }
+        }
+      }
+    },
+    "hierarchy.doubleByMonth.title" : {
+      "comment" : "Title for two-level year/month folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two Levels (Year / Month)"
+          }
+        }
+      }
+    },
+    "hierarchy.single.subtitle" : {
+      "comment" : "Subtitle for single-level folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One folder per day directly inside the destination."
+          }
+        }
+      }
+    },
+    "hierarchy.single.title" : {
+      "comment" : "Title for single-level folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Single Level"
+          }
+        }
+      }
+    },
+    "hierarchy.triple.subtitle" : {
+      "comment" : "Subtitle for three-level year/month/day folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Year folders → month folders → day folders."
+          }
+        }
+      }
+    },
+    "hierarchy.triple.title" : {
+      "comment" : "Title for three-level year/month/day folder hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Three Levels (Year / Month / Day)"
+          }
+        }
+      }
+    },
+    "main.dropDestinationSubtitle" : {
+      "comment" : "Subtitle shown in the empty Organize Into drop well",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dated subfolders will be created directly inside this folder."
+          }
+        }
+      }
+    },
+    "main.dropDestinationTitle" : {
+      "comment" : "Title shown in the empty Organize Into drop well",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drop Destination Folder Here"
+          }
+        }
+      }
+    },
+    "main.dropSourcesSubtitle" : {
+      "comment" : "Subtitle shown in the empty Copy From drop well",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos (JPEG, HEIC, RAW), videos, documents, or entire memory cards. Originals are never deleted."
+          }
+        }
+      }
+    },
+    "main.dropSourcesTitle" : {
+      "comment" : "Title shown in the empty Copy From drop well",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drop Files or Folders Here"
+          }
+        }
+      }
+    },
+    "main.exifAndVideoDates" : {
+      "comment" : "Checkbox label for using embedded EXIF and video creation dates",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EXIF & Video Dates"
+          }
+        }
+      }
+    },
+    "main.exifAndVideoDatesHelp" : {
+      "comment" : "Tooltip for the EXIF & Video Dates toggle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read embedded EXIF (JPEG, TIFF, HEIC, RAW) and video creation dates before falling back to file modification dates."
+          }
+        }
+      }
+    },
+    "main.filterRulesBadgeHelp" : {
+      "comment" : "Tooltip for the active filter rules summary pill",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active file or folder filter rules. Click to edit in Settings."
+          }
+        }
+      }
+    },
+    "main.lastReport" : {
+      "comment" : "Footer button to reopen the most recent copy report",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last Report"
+          }
+        }
+      }
+    },
+    "main.lastRunSummary" : {
+      "comment" : "Footer summary of the most recent organize run",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last run: %1$(copied)lld copied, %2$(skipped)lld skipped, %3$(errors)lld errors"
+          }
+        }
+      }
+    },
+    "main.organize" : {
+      "comment" : "Primary action button to start organizing files",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organize"
+          }
+        }
+      }
+    },
+    "main.progressFinishing" : {
+      "comment" : "Progress caption while finalizing the organize run",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finishing…"
+          }
+        }
+      }
+    },
+    "main.progressItemsCount" : {
+      "comment" : "Progress counter showing completed out of total items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(completed)lld of %2$(total)lld"
+          }
+        }
+      }
+    },
+    "main.readyPrompt" : {
+      "comment" : "Idle footer message prompting the user to select sources and destination",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select source items and a destination folder to begin."
+          }
+        }
+      }
+    },
+    "main.recentCopyFromHelp" : {
+      "comment" : "Tooltip for the recent Copy From menu button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Copy From items"
+          }
+        }
+      }
+    },
+    "main.recentDestinationsHelp" : {
+      "comment" : "Tooltip for the recent Organize Into menu button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Organize Into folders"
+          }
+        }
+      }
+    },
+    "main.removeFromCopyFromHelp" : {
+      "comment" : "Tooltip on the remove button for a Copy From row",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from Copy From"
+          }
+        }
+      }
+    },
+    "main.settingsLinkHelp" : {
+      "comment" : "Tooltip on the Date Folder settings shortcut pill",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure folder organization and rules in Settings (⌘,)"
+          }
+        }
+      }
+    },
+    "menu.aboutVinyasa" : {
+      "comment" : "Menu item to show the About Vinyasa panel",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About Vinyasa"
+          }
+        }
+      }
+    },
+    "menu.cancelOrganizing" : {
+      "comment" : "Menu item to cancel an active organize run",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel Organizing"
+          }
+        }
+      }
+    },
+    "menu.clearRecentDestinations" : {
+      "comment" : "Menu item to clear recent destination folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Recent Destinations"
+          }
+        }
+      }
+    },
+    "menu.clearRecentSources" : {
+      "comment" : "Menu item to clear recent source items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Recent Sources"
+          }
+        }
+      }
+    },
+    "menu.noRecentDestinations" : {
+      "comment" : "Placeholder menu item when there are no recent destinations",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Recent Destinations"
+          }
+        }
+      }
+    },
+    "menu.noRecentSources" : {
+      "comment" : "Placeholder menu item when there are no recent sources",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Recent Sources"
+          }
+        }
+      }
+    },
+    "menu.organizeNow" : {
+      "comment" : "Menu item to start organizing files",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organize Now"
+          }
+        }
+      }
+    },
+    "menu.recentCopyFrom" : {
+      "comment" : "File menu submenu for recent source locations",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Copy From"
+          }
+        }
+      }
+    },
+    "menu.recentDestinations" : {
+      "comment" : "File menu submenu for recent destination folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Destinations"
+          }
+        }
+      }
+    },
+    "menu.selectCopyFrom" : {
+      "comment" : "File menu item to choose source items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Copy From…"
+          }
+        }
+      }
+    },
+    "menu.selectOrganizeInto" : {
+      "comment" : "File menu item to choose destination folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Organize Into…"
+          }
+        }
+      }
+    },
+    "menu.showLastReport" : {
+      "comment" : "File menu item to show the most recent copy report",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Last Report"
+          }
+        }
+      }
+    },
+    "menu.vinyasaHelp" : {
+      "comment" : "Help menu item to open the Vinyasa Help window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vinyasa Help"
+          }
+        }
+      }
+    },
+    "panel.selectDestinationTitle" : {
+      "comment" : "Open panel title when choosing a destination folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Destination Folder"
+          }
+        }
+      }
+    },
+    "panel.selectSourcesTitle" : {
+      "comment" : "Open panel title when choosing source files or folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Files or Folders to Copy"
+          }
+        }
+      }
+    },
+    "patternEditor.badge.invalid" : {
+      "comment" : "Badge indicating a pattern has invalid syntax",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid"
+          }
+        }
+      }
+    },
+    "patternEditor.badge.regex" : {
+      "comment" : "Badge indicating a pattern is a regular expression",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regex"
+          }
+        }
+      }
+    },
+    "patternEditor.badge.wildcard" : {
+      "comment" : "Badge indicating a pattern is a wildcard pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wildcard"
+          }
+        }
+      }
+    },
+    "patternEditor.clearAllPatterns" : {
+      "comment" : "Destructive menu action to clear all patterns in the editor",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear All Patterns"
+          }
+        }
+      }
+    },
+    "patternEditor.presets" : {
+      "comment" : "Menu button title for inserting preset pattern groups",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presets"
+          }
+        }
+      }
+    },
+    "patternEditor.removePatternHelp" : {
+      "comment" : "Tooltip on the remove pattern button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove pattern"
+          }
+        }
+      }
+    },
+    "patternEditor.validRegex" : {
+      "comment" : "Validation feedback when a draft pattern is a valid regex",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid anchored regular expression (case-insensitive)"
+          }
+        }
+      }
+    },
+    "patternEditor.validRegexHelp" : {
+      "comment" : "Tooltip for a valid regex pattern badge",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid regex pattern"
+          }
+        }
+      }
+    },
+    "patternEditor.validWildcard" : {
+      "comment" : "Validation feedback when a draft pattern is a valid wildcard",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid wildcard pattern (* = 1+ chars, ? = 1 char, case-insensitive)"
+          }
+        }
+      }
+    },
+    "patternEditor.validWildcardHelp" : {
+      "comment" : "Tooltip for a valid wildcard pattern badge",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valid wildcard pattern"
+          }
+        }
+      }
+    },
+    "progress.scanningFiles" : {
+      "comment" : "Initial progress text while discovering source files",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanning files…"
+          }
+        }
+      }
+    },
+    "report.badge.renamed" : {
+      "comment" : "Status badge on a copied item that was renamed on collision",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renamed"
+          }
+        }
+      }
+    },
+    "report.badge.replaced" : {
+      "comment" : "Status badge on a copied item that overwrote an existing file",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replaced"
+          }
+        }
+      }
+    },
+    "report.cancelledBanner" : {
+      "comment" : "Warning banner when an organize run was cancelled early",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operation was cancelled before completion. Items already copied remain intact."
+          }
+        }
+      }
+    },
+    "report.column.dateFolder" : {
+      "comment" : "Report table column header for destination date folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date Folder"
+          }
+        }
+      }
+    },
+    "report.column.dateUsed" : {
+      "comment" : "Report table column header for timestamp used",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date Used"
+          }
+        }
+      }
+    },
+    "report.column.destination" : {
+      "comment" : "Report table column header for destination path",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Destination"
+          }
+        }
+      }
+    },
+    "report.column.error" : {
+      "comment" : "Report table column header for error message",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        }
+      }
+    },
+    "report.column.item" : {
+      "comment" : "Report table column header for filename or folder name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item"
+          }
+        }
+      }
+    },
+    "report.column.location" : {
+      "comment" : "Report table column header for source directory",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        }
+      }
+    },
+    "report.column.reason" : {
+      "comment" : "Report table column header for skip reason",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reason"
+          }
+        }
+      }
+    },
+    "report.column.source" : {
+      "comment" : "Report table column header for date metadata source",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source"
+          }
+        }
+      }
+    },
+    "report.context.revealCopied" : {
+      "comment" : "Context menu action to reveal the copied item in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal Copied Item in Finder"
+          }
+        }
+      }
+    },
+    "report.context.revealDestination" : {
+      "comment" : "Context menu action to reveal the destination path in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal Destination in Finder"
+          }
+        }
+      }
+    },
+    "report.context.revealExisting" : {
+      "comment" : "Context menu action to reveal the existing destination file in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal Existing File in Finder"
+          }
+        }
+      }
+    },
+    "report.context.revealOriginal" : {
+      "comment" : "Context menu action to reveal the original file in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal Original in Finder"
+          }
+        }
+      }
+    },
+    "report.context.revealSource" : {
+      "comment" : "Context menu action to reveal the source item in Finder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reveal Source in Finder"
+          }
+        }
+      }
+    },
+    "report.duration.seconds" : {
+      "comment" : "Elapsed duration in seconds (1 second or longer)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(seconds).1fs"
+          }
+        }
+      }
+    },
+    "report.duration.subsecond" : {
+      "comment" : "Elapsed duration in seconds (under 1 second)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(seconds).2fs"
+          }
+        }
+      }
+    },
+    "report.emptyCopiedDescription" : {
+      "comment" : "Empty state description when no files were copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No files were copied during this run."
+          }
+        }
+      }
+    },
+    "report.emptyCopiedMatchingTitle" : {
+      "comment" : "Empty state title when no copied items match the search filter",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Matching Copied Files"
+          }
+        }
+      }
+    },
+    "report.emptyCopiedTitle" : {
+      "comment" : "Empty state title when no files were copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Files Copied"
+          }
+        }
+      }
+    },
+    "report.emptyErrorsDescription" : {
+      "comment" : "Empty state description when no errors occurred",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All items completed without errors."
+          }
+        }
+      }
+    },
+    "report.emptyErrorsMatchingTitle" : {
+      "comment" : "Empty state title when no error items match the search filter",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Matching Errors"
+          }
+        }
+      }
+    },
+    "report.emptyErrorsTitle" : {
+      "comment" : "Empty state title when no errors occurred",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Errors"
+          }
+        }
+      }
+    },
+    "report.emptyFilterDescription" : {
+      "comment" : "Empty state description when the search filter has no matches",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try clearing the filter text."
+          }
+        }
+      }
+    },
+    "report.emptySkippedDescription" : {
+      "comment" : "Empty state description when no items were skipped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every discovered item was processed."
+          }
+        }
+      }
+    },
+    "report.emptySkippedMatchingTitle" : {
+      "comment" : "Empty state title when no skipped items match the search filter",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Matching Skipped Items"
+          }
+        }
+      }
+    },
+    "report.emptySkippedTitle" : {
+      "comment" : "Empty state title when no items were skipped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Items Skipped"
+          }
+        }
+      }
+    },
+    "report.filterItemsPlaceholder" : {
+      "comment" : "Placeholder in the report search field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter items…"
+          }
+        }
+      }
+    },
+    "report.openDestinationFolder" : {
+      "comment" : "Footer button in the report window to open the destination folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Destination Folder"
+          }
+        }
+      }
+    },
+    "report.organizedInto" : {
+      "comment" : "Subtitle prefix before the destination folder link in the report header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organized into"
+          }
+        }
+      }
+    },
+    "report.reassuranceFooter" : {
+      "comment" : "Safety reassurance note in the report window footer",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originals were copied, not moved. Review any skipped items or errors before deleting source files."
+          }
+        }
+      }
+    },
+    "report.sectionPickerLabel" : {
+      "comment" : "Accessibility label for the report tab picker",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Section"
+          }
+        }
+      }
+    },
+    "report.tab.copied" : {
+      "comment" : "Report metric card and tab label for copied items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied"
+          }
+        }
+      }
+    },
+    "report.tab.copiedCount" : {
+      "comment" : "Segmented control label for copied items with count",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied (%1$(count)lld)"
+          }
+        }
+      }
+    },
+    "report.tab.errors" : {
+      "comment" : "Report metric card and tab label for error items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errors"
+          }
+        }
+      }
+    },
+    "report.tab.errorsCount" : {
+      "comment" : "Segmented control label for error items with count",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errors (%1$(count)lld)"
+          }
+        }
+      }
+    },
+    "report.tab.skipped" : {
+      "comment" : "Report metric card and tab label for skipped items",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped"
+          }
+        }
+      }
+    },
+    "report.tab.skippedCount" : {
+      "comment" : "Segmented control label for skipped items with count",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped (%1$(count)lld)"
+          }
+        }
+      }
+    },
+    "report.unavailableDescription" : {
+      "comment" : "Empty state description when no report exists yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run an organize session to view copied, skipped, and error details."
+          }
+        }
+      }
+    },
+    "report.unavailableTitle" : {
+      "comment" : "Empty state title when no report exists yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Copy Report Available"
+          }
+        }
+      }
+    },
+    "settings.fileRules.emptyAllFilesTitle" : {
+      "comment" : "Empty pattern list title when Copy all files mode is active",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pattern list unused in “Copy all files” mode"
+          }
+        }
+      }
+    },
+    "settings.fileRules.emptySubtitle" : {
+      "comment" : "Empty pattern list hint explaining wildcard and regex syntax",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use * for 1+ characters, ? for 1 character, or wrap in /slashes/ for regular expressions."
+          }
+        }
+      }
+    },
+    "settings.fileRules.emptyTitle" : {
+      "comment" : "Empty pattern list title when no file patterns have been added",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No file patterns added yet"
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.matchesExcludeDetail" : {
+      "comment" : "Tooltip detail when a test filename matches an exclude pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matches an exclude pattern."
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.matchesIncludeDetail" : {
+      "comment" : "Tooltip detail when a test filename matches an include pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matches an include pattern."
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.noExcludeMatchDetail" : {
+      "comment" : "Tooltip detail when a test filename does not match any exclude pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Does not match any exclude pattern."
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.noIncludeMatchDetail" : {
+      "comment" : "Tooltip detail when a test filename does not match any include pattern",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Does not match any include pattern."
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.willCopy" : {
+      "comment" : "Sample tester badge indicating the filename will be copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Will Copy"
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.willCopyAllFilesDetail" : {
+      "comment" : "Tooltip detail when Copy all files mode copies a test filename",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All non-hidden files are copied in “Copy all files” mode."
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.willSkip" : {
+      "comment" : "Sample tester badge indicating the filename will be skipped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Will Skip"
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.willSkipHidden" : {
+      "comment" : "Sample tester badge indicating a hidden file will be skipped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Will Skip (Hidden)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.eval.willSkipHiddenDetail" : {
+      "comment" : "Tooltip detail explaining why dot-prefixed files are skipped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Files starting with '.' are skipped unless hidden items are included."
+          }
+        }
+      }
+    },
+    "settings.fileRules.filteringLabel" : {
+      "comment" : "Picker label for file filtering mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File Filtering:"
+          }
+        }
+      }
+    },
+    "settings.fileRules.includeHidden" : {
+      "comment" : "Toggle label for including hidden files and folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Include hidden files and folders"
+          }
+        }
+      }
+    },
+    "settings.fileRules.placeholder" : {
+      "comment" : "Placeholder in the file pattern input field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add pattern (e.g. *.heic, IMG_????.jpg, /raw_\\d+\\.dng/)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.preset.junk" : {
+      "comment" : "Preset menu item for system junk files",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Common System Junk (.DS_Store, Thumbs.db)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.preset.photos" : {
+      "comment" : "Preset menu item for photo file extensions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos (JPEG, HEIC, PNG, RAW)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.preset.sidecars" : {
+      "comment" : "Preset menu item for sidecar metadata files",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sidecars & Metadata (AAE, XMP)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.preset.videos" : {
+      "comment" : "Preset menu item for video file extensions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videos (MOV, MP4, M4V)"
+          }
+        }
+      }
+    },
+    "settings.fileRules.resetRules" : {
+      "comment" : "Button to reset file filtering rules to defaults",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset Rules"
+          }
+        }
+      }
+    },
+    "settings.fileRules.symlinksNote" : {
+      "comment" : "Safety note under the hidden items toggle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aliases and symbolic links are always skipped for safety."
+          }
+        }
+      }
+    },
+    "settings.fileRules.testPlaceholder" : {
+      "comment" : "Placeholder in the sample filename tester field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test a filename (e.g. IMG_4021.HEIC)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.clearFolderRules" : {
+      "comment" : "Button to clear all intact folder rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Folder Rules"
+          }
+        }
+      }
+    },
+    "settings.folderRules.description" : {
+      "comment" : "Explanation of intact folder copying in Folder Rules settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normally Vinyasa walks inside subfolders and organizes individual files. Folders whose names match a pattern below are copied intact as a single unit using the folder's modification date, without filtering their contents."
+          }
+        }
+      }
+    },
+    "settings.folderRules.emptySubtitle" : {
+      "comment" : "Empty state subtitle when no folder rules are configured",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All subfolders will be traversed and their individual files organized by date."
+          }
+        }
+      }
+    },
+    "settings.folderRules.emptyTitle" : {
+      "comment" : "Empty state title when no folder rules are configured",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No intact folder patterns configured"
+          }
+        }
+      }
+    },
+    "settings.folderRules.eval.copyIntact" : {
+      "comment" : "Sample tester badge indicating the folder will be copied intact",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Intact"
+          }
+        }
+      }
+    },
+    "settings.folderRules.eval.copyIntactDetail" : {
+      "comment" : "Tooltip detail when a test folder name matches an intact folder rule",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder will be copied intact using the folder's modification date."
+          }
+        }
+      }
+    },
+    "settings.folderRules.eval.traverseContents" : {
+      "comment" : "Sample tester badge indicating the folder's contents will be traversed",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traverse Contents"
+          }
+        }
+      }
+    },
+    "settings.folderRules.eval.traverseContentsDetail" : {
+      "comment" : "Tooltip detail when a test folder name will be traversed normally",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vinyasa will look inside this folder and organize its files individually."
+          }
+        }
+      }
+    },
+    "settings.folderRules.placeholder" : {
+      "comment" : "Placeholder in the folder pattern input field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add folder pattern (e.g. /panorama\\d+/, *.rtfd, Project_*)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.preset.packages" : {
+      "comment" : "Preset menu item for macOS package folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS Packages (*.bundle, *.rtfd, *.xcodeproj)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.preset.panoramas" : {
+      "comment" : "Preset menu item for panorama and burst folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panorama & Burst Folders (/panorama\\d+/, Burst_*)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.preset.projects" : {
+      "comment" : "Preset menu item for intact shoot folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intact Shoot Folders (Shoot_*, RAW_*)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.syntaxNote" : {
+      "comment" : "Pattern syntax legend in the Folder Rules footer",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntax: `*` = 1+ chars, `?` = 1 char, `/regex/` = anchored case-insensitive regex."
+          }
+        }
+      }
+    },
+    "settings.folderRules.testPlaceholder" : {
+      "comment" : "Placeholder in the sample folder name tester field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test a folder name (e.g. panorama04)"
+          }
+        }
+      }
+    },
+    "settings.folderRules.title" : {
+      "comment" : "Section headline in the Folder Rules tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Matching Folders Intact"
+          }
+        }
+      }
+    },
+    "settings.organization.datesAndCollisions" : {
+      "comment" : "Section headline for date source and collision settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dates & Collisions"
+          }
+        }
+      }
+    },
+    "settings.organization.dayFolderLabel" : {
+      "comment" : "Picker label for day folder format in three-level hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Day Folder:"
+          }
+        }
+      }
+    },
+    "settings.organization.daySubfolderLabel" : {
+      "comment" : "Picker label for day subfolder format in two-level hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Day Subfolder:"
+          }
+        }
+      }
+    },
+    "settings.organization.finderPreview" : {
+      "comment" : "Header for the live Finder folder hierarchy preview",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder Preview"
+          }
+        }
+      }
+    },
+    "settings.organization.finderPreviewSubtitle" : {
+      "comment" : "Caption explaining the live Finder preview tree",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How your destination folder will appear in Finder:"
+          }
+        }
+      }
+    },
+    "settings.organization.folderHierarchy" : {
+      "comment" : "Section headline for choosing folder nesting depth",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder Hierarchy"
+          }
+        }
+      }
+    },
+    "settings.organization.folderNameFormat" : {
+      "comment" : "Section headline for choosing date folder name formats",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder Name Format"
+          }
+        }
+      }
+    },
+    "settings.organization.levelsLabel" : {
+      "comment" : "Accessibility label for the folder hierarchy radio group",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Levels"
+          }
+        }
+      }
+    },
+    "settings.organization.monthFolderLabel" : {
+      "comment" : "Picker label for month folder format in three-level hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Month Folder:"
+          }
+        }
+      }
+    },
+    "settings.organization.monthSubfolderLabel" : {
+      "comment" : "Picker label for month subfolder format in two-level hierarchy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Month Subfolder:"
+          }
+        }
+      }
+    },
+    "settings.organization.resetDefaults" : {
+      "comment" : "Button to reset organization settings to defaults",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset Defaults"
+          }
+        }
+      }
+    },
+    "settings.organization.sortedAZ" : {
+      "comment" : "Caption indicating the Finder preview is sorted alphabetically",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorted A–Z"
+          }
+        }
+      }
+    },
+    "settings.organization.todayLabel" : {
+      "comment" : "Label before today's example date folder path",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today:"
+          }
+        }
+      }
+    },
+    "settings.organization.useEmbeddedDates" : {
+      "comment" : "Toggle label in Settings for reading embedded media dates",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use embedded EXIF & video creation dates"
+          }
+        }
+      }
+    },
+    "settings.tab.fileRules" : {
+      "comment" : "Settings tab title for File Rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File Rules"
+          }
+        }
+      }
+    },
+    "settings.tab.folderRules" : {
+      "comment" : "Settings tab title for Folder Rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder Rules"
+          }
+        }
+      }
+    },
+    "settings.tab.organization" : {
+      "comment" : "Settings tab title for Organization",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organization"
+          }
+        }
+      }
+    },
+    "skipReason.aliasOrSymlink" : {
+      "comment" : "Skip reason when an item is an alias or symbolic link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alias or symbolic link (always skipped)"
+          }
+        }
+      }
+    },
+    "skipReason.alreadyExists" : {
+      "comment" : "Skip reason when a file already exists in the date folder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File already exists in date folder"
+          }
+        }
+      }
+    },
+    "skipReason.excludedByPattern" : {
+      "comment" : "Skip reason when a file is excluded by filter rules",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded by file filter rules"
+          }
+        }
+      }
+    },
+    "skipReason.hiddenItem" : {
+      "comment" : "Skip reason when an item is hidden",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden file or folder"
+          }
+        }
+      }
+    },
+    "skipReason.identicalDuplicate" : {
+      "comment" : "Skip reason when a file is a byte-identical duplicate of an existing file",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identical duplicate of %1$(filename)@"
+          }
+        }
+      }
+    },
+    "window.copyReport" : {
+      "comment" : "Window title and header for the Copy Report window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Report"
+          }
+        }
+      }
+    },
+    "window.help" : {
+      "comment" : "Window title for the Vinyasa Help window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vinyasa Help"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

@@ -1,0 +1,137 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to build and upload (e.g. v1.0.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event.release.tag_name || inputs.tag || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-release:
+    name: Build & Publish Release
+    runs-on: xcode-27
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: Select Xcode 27.2
+        run: |
+          if [[ -d "/Applications/Xcode_27.2.app" ]]; then
+            sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
+          fi
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Resolve release metadata
+        id: release
+        env:
+          EVENT_TAG: ${{ github.event.release.tag_name || inputs.tag || github.ref_name }}
+        run: |
+          TAG="$EVENT_TAG"
+          RAW_VERSION="${TAG#v}"
+          MARKETING_VERSION="${RAW_VERSION%%-*}"
+          BUILD_NUMBER="$(git rev-parse --short HEAD)"
+
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "raw_version=${RAW_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "marketing_version=${MARKETING_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "build_number=${BUILD_NUMBER}" >> "$GITHUB_OUTPUT"
+
+      - name: Run unit tests
+        env:
+          BUILD_NUMBER: ${{ steps.release.outputs.build_number }}
+        run: |
+          xcodebuild test \
+            -project Vinyasa.xcodeproj \
+            -scheme Vinyasa \
+            -destination "platform=macOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            VINYASA_GIT_COMMIT="$BUILD_NUMBER"
+
+      - name: Build Release apps (arm64 & x86_64)
+        env:
+          BUILD_NUMBER: ${{ steps.release.outputs.build_number }}
+          MARKETING_VERSION: ${{ steps.release.outputs.marketing_version }}
+        run: |
+          EXTRA_ARGS=()
+          if [[ "$MARKETING_VERSION" =~ ^[0-9]+(\.[0-9]+)*$ ]]; then
+            EXTRA_ARGS+=("MARKETING_VERSION=${MARKETING_VERSION}")
+          fi
+
+          for ARCH in arm64 x86_64; do
+            echo "::group::Building Release (${ARCH})"
+            xcodebuild build \
+              -project Vinyasa.xcodeproj \
+              -scheme Vinyasa \
+              -configuration Release \
+              -destination "generic/platform=macOS" \
+              -derivedDataPath "build/DerivedData-${ARCH}" \
+              ARCHS="$ARCH" \
+              ONLY_ACTIVE_ARCH=NO \
+              CODE_SIGN_IDENTITY="-" \
+              CODE_SIGNING_REQUIRED=NO \
+              VINYASA_GIT_COMMIT="$BUILD_NUMBER" \
+              ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"}
+            echo "::endgroup::"
+          done
+
+      - name: Package Vinyasa.app (arm64 & x86_64)
+        env:
+          RAW_VERSION: ${{ steps.release.outputs.raw_version }}
+        run: |
+          rm -rf build/artifacts
+          mkdir -p build/artifacts
+
+          for ARCH in arm64 x86_64; do
+            APP_PATH="build/DerivedData-${ARCH}/Build/Products/Release/Vinyasa.app"
+            BUILT_ARCHS=$(lipo -archs "$APP_PATH/Contents/MacOS/Vinyasa")
+            if [[ "$BUILT_ARCHS" != "$ARCH" ]]; then
+              echo "Error: expected architecture '${ARCH}', got '${BUILT_ARCHS}'" >&2
+              exit 1
+            fi
+
+            ARCHIVE_FILE="Vinyasa-${RAW_VERSION}-${ARCH}.zip"
+            CHECKSUM_FILE="${ARCHIVE_FILE}.sha256"
+
+            ditto -c -k --keepParent "$APP_PATH" "build/artifacts/${ARCHIVE_FILE}"
+            (cd build/artifacts && shasum -a 256 "${ARCHIVE_FILE}" > "${CHECKSUM_FILE}")
+          done
+
+          ls -lh build/artifacts
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          ASSETS=(build/artifacts/*.zip build/artifacts/*.sha256)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          else
+            EXTRA_FLAGS=()
+            if [[ "$TAG" == *-* ]]; then
+              EXTRA_FLAGS+=("--prerelease")
+            fi
+            gh release create "$TAG" "${ASSETS[@]}" \
+              --title "Vinyasa ${TAG}" \
+              --generate-notes \
+              ${EXTRA_FLAGS[@]+"${EXTRA_FLAGS[@]}"}
+          fi
